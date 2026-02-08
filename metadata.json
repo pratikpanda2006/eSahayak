@@ -1,0 +1,9 @@
+{
+  "name": "eSahayak",
+  "description": "AI-powered inventory and profit intelligence app for Indian Kirana stores. Voice-first, simple, and WhatsApp-inspired.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ]
+}
